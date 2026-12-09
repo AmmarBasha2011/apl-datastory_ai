@@ -1,20 +1,20 @@
 {
-  "name": "datastory_ai",
-  "package": "datastory-ai",
-  "version": "1.0.0",
-  "title": "مكتبة datastory_ai — مكتبة datastory للغة APL للغة APL",
-  "description": "مكتبة datastory للغة APL. كلمات عربية للغة APL تلف حزمة datastory.",
-  "entry": "datastory_ai_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "datastory-ai"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "datastory_ai"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-datastory_ai"
+ "name": "datastory_ai",
+ "package": "datastory-ai",
+ "version": "1.0.0",
+ "title": "مكتبة datastory_ai للغة APL",
+ "description": "مكتبة datastory للغة APL. كلمات عربية للغة APL تلف حزمة datastory.",
+ "entry": "datastory_ai_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "datastory-ai"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "datastory_ai"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-datastory_ai"
 }
